@@ -4,3 +4,19 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "npm"
+    directories:
+      - "/angularfire-start"
+      - "/angularfire-start/functions"
+      - "/appcheck-start/hosting"
+      - "/appcheck/hosting"
+      - "/cloud-functions-start/functions"
+      - "/cloud-functions/functions"
+      - "/performance-monitoring"
+      - "/performance-monitoring-start"
+      - "/web"
+      - "/web-start"
+      - "/webframework"
+      - "/webframework/functions"
+    schedule:
+      interval: "weekly"
